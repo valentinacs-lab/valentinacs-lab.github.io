@@ -1,0 +1,240 @@
+export const strings = {
+  en: {
+    locale: 'en',
+    meta: {
+      title: 'Valentina Castelar Saavedra — Reporting Analyst & Business Intelligence',
+      description:
+        'Industrial engineer turned Reporting Analyst. Power BI, SQL and Python dashboards that turn operations and marketing data into decisions. Ten published analytics projects.',
+    },
+    nav: {
+      home: 'Home',
+      about: 'About',
+      projects: 'Projects',
+      skills: 'Skills',
+      experience: 'Experience',
+      contact: 'Contact',
+      menu: 'Menu',
+      close: 'Close',
+    },
+    hero: {
+      eyebrow: 'Reporting Analyst · Business Intelligence · Data Analytics',
+      name: 'Valentina Castelar Saavedra',
+      quote: 'Turning data into business intelligence and actionable insights.',
+      intro:
+        'Industrial engineer working at the point where operations, marketing and reporting meet. I build dashboards and reporting systems in Power BI, SQL and Python that answer a specific business question — and say what to do about it.',
+      location: 'Bogotá, Colombia · Open to remote and international roles',
+      ctaProjects: 'View projects',
+      ctaCV: 'Download CV',
+      ctaContact: 'Get in touch',
+      featured: 'Selected work',
+      scroll: 'Scroll',
+      stats: [
+        { value: '10', label: 'analytics projects published' },
+        { value: '3+', label: 'years in industrial data & quality' },
+        { value: '5', label: 'sectors analysed' },
+      ],
+    },
+    about: {
+      label: 'About',
+      title: 'An engineer’s approach to business reporting',
+      lead:
+        'I trained as an industrial engineer and graduated in 2019. That background is why I start from the process, not the chart: I look for where value is lost — a discount that erodes margin, a lead answered four hours late, a shift that fails more than the rest — and then build the reporting that makes it visible every week.',
+      body: [
+        'My work has moved across three environments: industrial data and quality analysis in a multinational, planning and indicator tracking on an industrial assembly project, and independent consulting in marketing analytics and business reporting for professional-services firms.',
+        'What stays constant is the method. Define the business question first. Validate the data before trusting it — every one of my projects cross-checks SQL against pandas. Build the dashboard around the decision, not the dataset. And end with a recommendation that names its own limits, because an analysis that hides its assumptions is not an analysis.',
+      ],
+      pillars: [
+        { title: 'Business Intelligence', text: 'Power BI dashboards and DAX models built for an executive read: KPI, gap, cause, next step.' },
+        { title: 'Reporting', text: 'Periodic reporting that is reproducible and auditable, with a data-quality log attached.' },
+        { title: 'Data Analytics', text: 'Python and SQL from cleaning to findings, with cross-validation between both engines.' },
+        { title: 'Operations Analysis', text: 'Earned value, schedule risk and statistical process control applied to real industrial problems.' },
+        { title: 'Marketing Intelligence', text: 'Funnels, CAC, ROAS and channel profitability — measured past the platform’s own metrics.' },
+      ],
+      noteTitle: 'A note on the data',
+      note:
+        'Every project on this site uses synthetic data generated with a fixed seed. No client, patient, case or company figures appear anywhere. The work demonstrates method, judgement and reporting craft — each repository declares its assumptions and limits in full.',
+    },
+    projects: {
+      label: 'Projects',
+      title: 'Ten analyses, ten decisions',
+      lead:
+        'Each project starts from a business question and ends with a recommendation and its limits. All data is synthetic; every repository documents how it was generated.',
+      filterAll: 'All',
+      viewCase: 'Read the analysis',
+      viewRepo: 'View repository',
+      problem: 'Business problem',
+      objective: 'Objective of the analysis',
+      data: 'Data',
+      tools: 'Tools',
+      architecture: 'Architecture',
+      findings: 'Key findings',
+      recommendations: 'Recommendations',
+      limits: 'Limits',
+      dashboard: 'Dashboard',
+      syntheticBadge: 'Synthetic data',
+      closeCase: 'Close',
+      ofTen: 'of 10',
+    },
+    skills: {
+      label: 'Skills',
+      title: 'Tools backed by published work',
+      lead:
+        'Only the tools evidenced by the repositories above or by the roles listed below. Nothing here is aspirational.',
+      core: 'Core',
+      support: 'Supporting',
+    },
+    experience: {
+      label: 'Experience',
+      title: 'Where the method was built',
+      lead: 'Roles as published on LinkedIn.',
+      current: 'Current',
+      related: 'Related project',
+      education: 'Education',
+      educationTitle: 'Industrial Engineer',
+      educationDetail: 'Graduated 2019',
+    },
+    contact: {
+      label: 'Contact',
+      title: 'Let’s talk about your reporting',
+      lead:
+        'Available for Reporting Analyst and Business Intelligence roles, remote or international, and for consulting engagements in reporting and data analysis.',
+      emailLabel: 'Email',
+      linkedinLabel: 'LinkedIn',
+      githubLabel: 'GitHub',
+      cta: 'Send an email',
+      copy: 'Copy address',
+      copied: 'Copied',
+    },
+    footer: {
+      built: 'Built with React, Vite and Tailwind CSS. Published on GitHub Pages.',
+      rights: 'All rights reserved.',
+      data: 'All project figures come from synthetic datasets.',
+    },
+    lang: { switch: 'Cambiar a español', short: 'ES' },
+  },
+
+  es: {
+    locale: 'es',
+    meta: {
+      title: 'Valentina Castelar Saavedra — Reporting Analyst & Business Intelligence',
+      description:
+        'Ingeniera industrial y Reporting Analyst. Dashboards en Power BI, SQL y Python que convierten datos de operaciones y marketing en decisiones. Diez proyectos de analítica publicados.',
+    },
+    nav: {
+      home: 'Inicio',
+      about: 'Perfil',
+      projects: 'Proyectos',
+      skills: 'Competencias',
+      experience: 'Experiencia',
+      contact: 'Contacto',
+      menu: 'Menú',
+      close: 'Cerrar',
+    },
+    hero: {
+      eyebrow: 'Reporting Analyst · Business Intelligence · Data Analytics',
+      name: 'Valentina Castelar Saavedra',
+      quote: 'Turning data into business intelligence and actionable insights.',
+      intro:
+        'Ingeniera industrial trabajando en el punto donde se cruzan operaciones, marketing y reporting. Construyo dashboards y sistemas de reportes en Power BI, SQL y Python que responden una pregunta concreta de negocio y dicen qué hacer con la respuesta.',
+      location: 'Bogotá, Colombia · Disponible para roles remotos e internacionales',
+      ctaProjects: 'Ver proyectos',
+      ctaCV: 'Descargar CV',
+      ctaContact: 'Contactar',
+      featured: 'Trabajo destacado',
+      scroll: 'Bajar',
+      stats: [
+        { value: '10', label: 'proyectos de analítica publicados' },
+        { value: '3+', label: 'años en datos y calidad industrial' },
+        { value: '5', label: 'sectores analizados' },
+      ],
+    },
+    about: {
+      label: 'Perfil',
+      title: 'Reporting con criterio de ingeniería',
+      lead:
+        'Me formé como ingeniera industrial y me gradué en 2019. Por eso empiezo por el proceso y no por el gráfico: busco dónde se pierde valor —un descuento que erosiona el margen, un lead respondido cuatro horas tarde, un turno que falla más que el resto— y después construyo el reporte que lo deja visible cada semana.',
+      body: [
+        'Mi trabajo ha pasado por tres entornos: análisis de datos y calidad industrial en una multinacional, planeación y seguimiento de indicadores en un proyecto de montaje industrial, y consultoría independiente en marketing analytics y reporting de negocio para firmas de servicios profesionales.',
+        'Lo que se mantiene es el método. Definir primero la pregunta de negocio. Validar los datos antes de confiar en ellos: todos mis proyectos cruzan SQL contra pandas. Construir el dashboard alrededor de la decisión, no del dataset. Y cerrar con una recomendación que declare sus propios límites, porque un análisis que esconde sus supuestos no es un análisis.',
+      ],
+      pillars: [
+        { title: 'Business Intelligence', text: 'Dashboards en Power BI y modelos DAX pensados para lectura ejecutiva: KPI, brecha, causa y siguiente paso.' },
+        { title: 'Reporting', text: 'Reportes periódicos reproducibles y auditables, con registro de calidad de datos adjunto.' },
+        { title: 'Data Analytics', text: 'Python y SQL desde la limpieza hasta los hallazgos, con validación cruzada entre ambos motores.' },
+        { title: 'Análisis de operaciones', text: 'Valor ganado, riesgo de cronograma y control estadístico de proceso aplicados a problemas industriales reales.' },
+        { title: 'Marketing Intelligence', text: 'Embudos, CAC, ROAS y rentabilidad por canal, medidos más allá de las métricas de la propia plataforma.' },
+      ],
+      noteTitle: 'Una nota sobre los datos',
+      note:
+        'Todos los proyectos de este sitio usan datos sintéticos generados con semilla fija. No aparece ninguna cifra de clientes, pacientes, casos ni empresas reales. El trabajo demuestra método, criterio y oficio de reporting: cada repositorio declara por completo sus supuestos y límites.',
+    },
+    projects: {
+      label: 'Proyectos',
+      title: 'Diez análisis, diez decisiones',
+      lead:
+        'Cada proyecto parte de una pregunta de negocio y termina en una recomendación con sus límites. Todos los datos son sintéticos y cada repositorio documenta cómo se generaron.',
+      filterAll: 'Todos',
+      viewCase: 'Leer el análisis',
+      viewRepo: 'Ver repositorio',
+      problem: 'Problema de negocio',
+      objective: 'Objetivo del análisis',
+      data: 'Datos',
+      tools: 'Herramientas',
+      architecture: 'Arquitectura',
+      findings: 'Hallazgos principales',
+      recommendations: 'Recomendaciones',
+      limits: 'Límites',
+      dashboard: 'Dashboard',
+      syntheticBadge: 'Datos sintéticos',
+      closeCase: 'Cerrar',
+      ofTen: 'de 10',
+    },
+    skills: {
+      label: 'Competencias',
+      title: 'Herramientas respaldadas por trabajo publicado',
+      lead:
+        'Solo las herramientas con evidencia en los repositorios anteriores o en los cargos listados abajo. Nada en esta sección es aspiracional.',
+      core: 'Principal',
+      support: 'Apoyo',
+    },
+    experience: {
+      label: 'Experiencia',
+      title: 'Dónde se construyó el método',
+      lead: 'Cargos tal como están publicados en LinkedIn.',
+      current: 'Actual',
+      related: 'Proyecto relacionado',
+      education: 'Formación',
+      educationTitle: 'Ingeniera Industrial',
+      educationDetail: 'Graduada en 2019',
+    },
+    contact: {
+      label: 'Contacto',
+      title: 'Hablemos de tu reporting',
+      lead:
+        'Disponible para roles de Reporting Analyst y Business Intelligence, remotos o internacionales, y para consultoría en reporting y análisis de datos.',
+      emailLabel: 'Correo',
+      linkedinLabel: 'LinkedIn',
+      githubLabel: 'GitHub',
+      cta: 'Enviar un correo',
+      copy: 'Copiar dirección',
+      copied: 'Copiado',
+    },
+    footer: {
+      built: 'Construido con React, Vite y Tailwind CSS. Publicado en GitHub Pages.',
+      rights: 'Todos los derechos reservados.',
+      data: 'Todas las cifras de los proyectos provienen de datos sintéticos.',
+    },
+    lang: { switch: 'Switch to English', short: 'EN' },
+  },
+}
+
+export const profile = {
+  email: 'valentinacastelarsaavedra@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/valecastelarsaavedra/',
+  github: 'https://github.com/valentinacs-lab',
+  cv: {
+    en: 'cv/Valentina-Castelar-Saavedra-CV-EN.pdf',
+    es: 'cv/Valentina-Castelar-Saavedra-CV-ES.pdf',
+  },
+  site: 'https://valentinacs-lab.github.io',
+}

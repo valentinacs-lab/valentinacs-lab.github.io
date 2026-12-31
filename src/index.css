@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --shell-x: clamp(1.25rem, 5vw, 4.5rem);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    /* `clip` recorta el desbordamiento lateral sin crear un contenedor de
+       desplazamiento, así que no rompe `position: sticky` ni el scroll suave. */
+    overflow-x: clip;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: .001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: .001ms !important;
+    }
+  }
+
+  body {
+    @apply bg-ink-900 text-chalk font-sans antialiased;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'ss01';
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background: rgba(74, 144, 255, .3);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid #4A90FF;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+}
+
+@layer components {
+  .shell {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: var(--shell-x);
+  }
+
+  .label-kicker {
+    @apply font-mono text-[11px] uppercase tracking-label text-volt;
+  }
+
+  .rule {
+    @apply h-px w-full bg-gradient-to-r from-ink-400 via-ink-400/40 to-transparent;
+  }
+
+  .surface {
+    @apply rounded-xl border border-ink-500/80 bg-ink-700/60 backdrop-blur-[2px];
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-medium
+           transition-all duration-300 ease-out select-none;
+  }
+
+  .btn-primary {
+    @apply btn bg-volt text-white shadow-[0_0_0_0_rgba(74,144,255,.45)]
+           hover:bg-volt-soft hover:shadow-[0_8px_30px_-8px_rgba(74,144,255,.75)] hover:-translate-y-0.5;
+  }
+
+  .btn-ghost {
+    @apply btn border border-ink-400 text-chalk-dim
+           hover:border-volt/70 hover:text-chalk hover:bg-volt/5 hover:-translate-y-0.5;
+  }
+
+  .link-underline {
+    @apply relative inline-block text-chalk-dim transition-colors duration-200 hover:text-chalk;
+    background-image: linear-gradient(#4A90FF, #4A90FF);
+    background-size: 0% 1px;
+    background-repeat: no-repeat;
+    background-position: left 95%;
+    transition: background-size .35s cubic-bezier(.22,.61,.36,1), color .2s;
+  }
+  .link-underline:hover { background-size: 100% 1px; }
+
+  .grain::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: .5;
+    background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,.035) 1px, transparent 0);
+    background-size: 28px 28px;
+  }
+}
+
+/* Barra de desplazamiento discreta y acorde a la paleta */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #070B12; }
+::-webkit-scrollbar-thumb { background: #1C2838; border-radius: 99px; border: 2px solid #070B12; }
+::-webkit-scrollbar-thumb:hover { background: #263348; }
